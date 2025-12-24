@@ -1,0 +1,10 @@
+backend/.env
+backend/course_id.txt
+backend/credentials.json
+backend/job_id.txt
+backend/what_have_done_test.txt
+backend/token.json
+backend/uploads
+backend/summary
+backend/.*
+backend/__*
